@@ -22,7 +22,7 @@ const CONTACT = {
 } as const;
 const WHATSAPP_NUMBER = CONTACT.whatsapp;
 const generalMessage =
-  "مرحبًا كابتن عاصم، مهتم ببرامج ASEM Coaching وعايز أعرف أنسب باقة لهدفي. ممكن تساعدني؟";
+  "مرحبًا كابتن عاصم، مهتم ببرامج ASSEM Coaching وعايز أعرف أنسب باقة لهدفي. ممكن تساعدني؟";
 const generalWhatsapp = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(generalMessage)}`;
 
 type IconName = "arrow" | "cap" | "check" | "chevron" | "close" | "gallery" | "menu";
@@ -115,10 +115,10 @@ function Header({
     <>
       <header className="site-header">
         <div className="container nav-wrap">
-          <a className="brand" href="#home" onClick={close} aria-label="ASEM Coaching - الرئيسية">
+          <a className="brand" href="#home" onClick={close} aria-label="ASSEM Coaching - الرئيسية">
             <span className="brand-mark">A</span>
             <span>
-              ASEM <b>COACHING</b>
+              ASSEM <b>COACHING</b>
             </span>
           </a>
           <nav className="desktop-nav" aria-label="التنقل الرئيسي">
@@ -158,7 +158,7 @@ function Header({
           onClick={(event) => event.stopPropagation()}
         >
           <div className="mobile-menu-head">
-            <span>ASEM COACHING</span>
+            <span>ASSEM COACHING</span>
             <button
               className="mobile-menu-close"
               type="button"
@@ -237,8 +237,8 @@ function Hero({ language }: { language: Language }) {
           </h1>
           <p className="hero-lead">
             {language === "ar"
-              ? "سواء هدفك تخسيس أو تضخيم أو لياقة أحسن، اختار برنامج ASEM Coaching وابدأ خطتك الـ 3 شهور."
-              : "Fat loss, muscle building, or better fitness — pick your ASEM Coaching program and start your 3-month plan."}
+              ? "سواء هدفك تخسيس أو تضخيم أو لياقة أحسن، اختار برنامج ASSEM Coaching وابدأ خطتك الـ 3 شهور."
+              : "Fat loss, muscle building, or better fitness — pick your ASSEM Coaching program and start your 3-month plan."}
           </p>
           <ul className="hero-points">
             {[
@@ -329,7 +329,7 @@ function Goals() {
         <SectionHeading
           eyebrow="أهداف التدريب"
           title="هدفك إيه؟ خلينا نبدأ منه."
-          description="كل جسم له هدف مختلف، وعشان كده برامج ASEM Coaching بتغطي 3 أهداف أساسية تساعدك تختار الاتجاه المناسب ليك."
+          description="كل جسم له هدف مختلف، وعشان كده برامج ASSEM Coaching بتغطي 3 أهداف أساسية تساعدك تختار الاتجاه المناسب ليك."
         />
         <div className="goals-grid">
           {goals.map((goal) => (
@@ -413,7 +413,7 @@ function About() {
           <SectionHeading
             eyebrow="عن المدرب"
             title="خطتك مع مدرب عنده أساس علمي."
-            description="في ASEM Coaching، التدريب مش مجرد جداول أكل وتمرين؛ هو برنامج مبني على أساس علمي، مع مراعاة هدفك وإمكانياتك."
+            description="في ASSEM Coaching، التدريب مش مجرد جداول أكل وتمرين؛ هو برنامج مبني على أساس علمي، مع مراعاة هدفك وإمكانياتك."
           />
           <div className="credentials">
             <h3>Education &amp; Certifications</h3>
@@ -445,7 +445,7 @@ function About() {
           <figure>
             <img src={coachThree} alt="الكابتن عاصم في الجيم" />
           </figure>
-          <span className="collage-label">ASEM / COACH</span>
+          <span className="collage-label">ASSEM / COACH</span>
         </div>
       </div>
     </section>
@@ -569,7 +569,7 @@ function PricingCard({
       {item.featured && <span className="popular-badge">الأكثر طلباً</span>}
       <div className="package-top">
         <div>
-          <span>ASEM COACHING</span>
+          <span>ASSEM COACHING</span>
           <h3 dir="ltr">{item.name}</h3>
         </div>
         <span className="package-index">0{packages.indexOf(item) + 1}</span>
@@ -949,7 +949,7 @@ function Footer() {
           <a className="brand" href="#home">
             <span className="brand-mark">A</span>
             <span>
-              ASEM <b>COACHING</b>
+              ASSEM <b>COACHING</b>
             </span>
           </a>
           <p>برامج تخسيس وتضخيم ولياقة عامة، مع مستويات مختلفة من التدريب والمتابعة لمدة 3 شهور.</p>
@@ -981,7 +981,7 @@ function Footer() {
         </div>
       </div>
       <div className="container copyright">
-        <span>© 2026 ASEM Coaching. جميع الحقوق محفوظة.</span>
+        <span>© 2026 ASSEM Coaching. جميع الحقوق محفوظة.</span>
         <span>DISCIPLINE · STRENGTH · PERFORMANCE</span>
       </div>
     </footer>
@@ -1023,8 +1023,8 @@ export default function App() {
       "تدريب أونلاين لمدة 3 شهور": "3-month online coaching",
       "جسمك اللي بتتمناه": "The body you've always wanted",
       "يبدأ بخطة صح.": "starts with the right plan.",
-      "سواء هدفك تخسيس، تضخيم، أو تحسين لياقتك العامة، اختار برنامجك مع ASEM Coaching وابدأ خطة أكل وتمرين مناسبة لهدفك وإمكانياتك لمدة 3 شهور.":
-        "Whether your goal is fat loss, muscle building, or better general fitness, choose your ASEM Coaching program and start a three-month nutrition and training plan suited to your goal and abilities.",
+      "سواء هدفك تخسيس، تضخيم، أو تحسين لياقتك العامة، اختار برنامجك مع ASSEM Coaching وابدأ خطة أكل وتمرين مناسبة لهدفك وإمكانياتك لمدة 3 شهور.":
+        "Whether your goal is fat loss, muscle building, or better general fitness, choose your ASSEM Coaching program and start a three-month nutrition and training plan suited to your goal and abilities.",
       "برامج تخسيس وتضخيم ولياقة عامة.": "Fat loss, muscle building, and general fitness programs.",
       "خطط غذائية وتمرينية حسب الباقة.": "Nutrition and training plans based on your package.",
       "متابعة وشرح وتواصل عبر واتساب.": "Guidance, follow-up, and communication via WhatsApp.",
@@ -1034,8 +1034,8 @@ export default function App() {
         "All programs run for 3 months — booking and communication via WhatsApp.",
       "أهداف التدريب": "Training goals",
       "هدفك إيه؟ خلينا نبدأ منه.": "What is your goal? Let's start there.",
-      "كل جسم له هدف مختلف، وعشان كده برامج ASEM Coaching بتغطي 3 أهداف أساسية تساعدك تختار الاتجاه المناسب ليك.":
-        "Every body has a different goal. ASEM Coaching covers three core goals to help you choose the right direction.",
+      "كل جسم له هدف مختلف، وعشان كده برامج ASSEM Coaching بتغطي 3 أهداف أساسية تساعدك تختار الاتجاه المناسب ليك.":
+        "Every body has a different goal. ASSEM Coaching covers three core goals to help you choose the right direction.",
       التخسيس: "Fat Loss",
       التضخيم: "Muscle Building",
       "اللياقة العامة": "General Fitness",
@@ -1058,8 +1058,8 @@ export default function App() {
         "General fitness means improving physical abilities such as strength, endurance, flexibility, and mobility. It suits people who want to stay active and improve overall fitness.",
       "عن المدرب": "About the coach",
       "خطتك مع مدرب عنده أساس علمي.": "A plan built on a scientific foundation.",
-      "في ASEM Coaching، التدريب مش مجرد جداول أكل وتمرين؛ هو برنامج مبني على أساس علمي، مع مراعاة هدفك وإمكانياتك.":
-        "At ASEM Coaching, training is more than meal and workout schedules; it is a science-based program tailored to your goal and abilities.",
+      "في ASSEM Coaching، التدريب مش مجرد جداول أكل وتمرين؛ هو برنامج مبني على أساس علمي، مع مراعاة هدفك وإمكانياتك.":
+        "At ASSEM Coaching, training is more than meal and workout schedules; it is a science-based program tailored to your goal and abilities.",
       "اختيارك للبرنامج المناسب هو أول خطوة، والفرق بين الباقات هو مستوى المتابعة والدعم اللي هتحصل عليه خلال رحلتك.":
         "Choosing the right program is the first step. Packages differ by the level of support and follow-up you receive.",
       "طريقة الاشتراك": "How it works",
@@ -1168,8 +1168,8 @@ export default function App() {
       "تواصل معنا": "Contact us",
       "برامج تخسيس وتضخيم ولياقة عامة، مع مستويات مختلفة من التدريب والمتابعة لمدة 3 شهور.":
         "Fat loss, muscle building, and general fitness programs with different support levels for 3 months.",
-      "© 2026 ASEM Coaching. جميع الحقوق محفوظة.": "© 2026 ASEM Coaching. All rights reserved.",
-      "ASEM Coaching - الرئيسية": "ASEM Coaching - Home",
+      "© 2026 ASSEM Coaching. جميع الحقوق محفوظة.": "© 2026 ASSEM Coaching. All rights reserved.",
+      "ASSEM Coaching - الرئيسية": "ASSEM Coaching - Home",
       "التنقل الرئيسي": "Main navigation",
       "فتح القائمة": "Open menu",
       "إغلاق القائمة": "Close menu",
@@ -1181,9 +1181,9 @@ export default function App() {
       "تمرين التضخيم": "Muscle Building training",
       "تمرين اللياقة العامة": "General Fitness training",
       "إغلاق النافذة": "Close dialog",
-      "الكابتن عاصم في صالة التدريب": "Coach Asem in the gym",
-      "الكابتن عاصم أثناء التدريب": "Coach Asem training",
-      "الكابتن عاصم في الجيم": "Coach Asem at the gym",
+      "الكابتن عاصم في صالة التدريب": "Coach Assem in the gym",
+      "الكابتن عاصم أثناء التدريب": "Coach Assem training",
+      "الكابتن عاصم في الجيم": "Coach Assem at the gym",
       "اختيار العملة": "Choose currency",
       "صورة قبل وبعد": "Before and after image placeholder",
       "تقييم سيتم إضافته لاحقًا": "Rating to be added later",
